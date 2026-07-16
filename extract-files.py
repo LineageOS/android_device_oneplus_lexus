@@ -91,6 +91,11 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace(b'\x21\x0b\x00\x54\xe9\xa7\x41\xb9\x09\x0c\x00\x34\xf0\x97\x40\xf9', b'\x21\x0b\x00\x54\xe9\xa7\x41\xb9\x60\x00\x00\x14\xf0\x97\x40\xf9')
         .binary_regex_replace(b'\x3e\x00\x80\x52\xe9\xa7\x41\xb9\x49\xf4\xff\x35\xed\xa3\x40\xf9', b'\x3e\x00\x80\x52\xe9\xa7\x41\xb9\x1f\x20\x03\xd5\xed\xa3\x40\xf9')
         .binary_regex_replace(b'\x9f\x00\x14\x6b\x60\xd3\x44\x7a\x4b\x00\x00\x54\x6a\x8c\xfe\x34\xf7\x4b\x40\xf9', b'\x9f\x00\x14\x6b\x60\xd3\x44\x7a\x1f\x20\x03\xd5\x63\xf4\xff\x17\xf7\x4b\x40\xf9'),
+    'vendor/lib64/libcamera2ndk_vendor.so': blob_fixup()
+        .replace_needed('android.frameworks.cameraservice.device-V1-ndk.so', 'android.frameworks.cameraservice.device-V3-ndk.so')
+        .replace_needed('android.frameworks.cameraservice.service-V1-ndk.so', 'android.frameworks.cameraservice.service-V3-ndk.so'),
+    'vendor/lib64/libcwb_qcom_aidl.so': blob_fixup()
+        .add_needed('libui_shim.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
