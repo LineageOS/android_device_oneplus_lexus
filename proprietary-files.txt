@@ -197,6 +197,7 @@ odm/etc/camera/gm_tcs3449_golden
 odm/etc/camera/main_inv_mapxy_33x25.bin
 odm/etc/camera/main_mapxy_33x25.bin
 odm/etc/camera/media_profiles.xml
+odm/etc/camera/media_profiles.xml:vendor/etc/media_profiles_cliffs_v0.xml;TRYSRCFIRST
 odm/etc/camera/model_fdc.data
 odm/etc/camera/mvg_sat_config.json
 odm/etc/camera/oplus_eis_camera.vcfg
