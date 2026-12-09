@@ -51,6 +51,9 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('SystemCamera =  0;  0;  0;  0;  1;', 'SystemCamera =  0;  0;  0;  0;  0;')
         .regex_replace('OpenUltraHighResForXts        = false', 'OpenUltraHighResForXts        = true')
         .regex_replace(r'(\[OemSupportedCustomImageSizes0\]\n(?:    ImageSizes.*\n)*)', r'\1    ImageSizes[13] =  8192; 6144    # 4:3        full size\n'),
+    ('odm/etc/camera/media_profiles.xml', 'vendor/etc/media_profiles_cliffs_v0.xml'): blob_fixup()
+        .regex_replace(r'(cameraId="1" startOffsetMs[\s\S]*?quality="high"[\s\S]*?bitRate=)"\d+"(\s+width=)"1920"(\s+height=)"1080"', r'\1"50000000"\2"3840"\3"2160"')
+        .regex_replace(r'(cameraId="1" startOffsetMs[\s\S]*?)(<EncoderProfile quality="qcif")', r'\1<EncoderProfile quality="2160p" fileFormat="mp4" duration="30"><Video codec="h264" bitRate="50000000" width="3840" height="2160" frameRate="30" /><Audio codec="aac" bitRate="156000" sampleRate="48000" channels="2" /></EncoderProfile>\n    \2'),
     'odm/lib64/hw/camera.oemlayer.so': blob_fixup()
         .binary_regex_replace(b'\x68\x3e\x44\xb9\x68\x00\x00\x35\x68\x42\x44\xb9', b'\x68\x3e\x44\xb9\x03\x00\x00\x14\x68\x42\x44\xb9'),
     'odm/lib64/libAlgoProcess.so': blob_fixup()
