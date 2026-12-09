@@ -16,6 +16,10 @@ PRODUCT_COPY_FILES += \
 TARGET_SCREEN_HEIGHT := 2800
 TARGET_SCREEN_WIDTH := 1272
 
+# Camera
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/camera/media_profiles_cliffs_v0.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_cliffs_v0.xml
+
 # Display
 PRODUCT_PACKAGES += \
     vendor.oplus.hardware.displaycolorfeature-V1-ndk.vendor
