@@ -22,8 +22,8 @@ PRODUCT_MODEL := CPH2707
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="qssi_64-user 16 BP2A.250605.015 1794918516899 release-keys" \
-    BuildFingerprint=OnePlus/CPH2707IN/OP6131L1:16/UKQ1.231108.001/V.R4T2.430cd91-1c01564-1c1392c:user/release-keys \
+    BuildDesc="qssi_64-user 17 CP2A.260605.016 1795763619786 release-keys" \
+    BuildFingerprint=OnePlus/CPH2707IN/OP6131L1:17/UKQ1.231108.001/V.R4T2.49be065-227c233-227c238:user/release-keys \
     DeviceName=OP6131L1 \
     DeviceProduct=CPH2707 \
     SystemDevice=OP5E93L1 \

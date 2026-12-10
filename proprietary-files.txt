@@ -1,5 +1,5 @@
 ## All proprietary files from this list, unless pinned and noted otherwise,
-## are from OnePlus Nord 5 (CPH2707_16.0.5.1302(EX01)).
+## are from OnePlus Nord 5 (CPH2707_17.0.1.200(EX01)).
 
 # Current blobs with deps disabled:
 # com.oplus.node.mvgsat, com.oplus.node.sstabphoto, com.qti.node.dewarp, com.qti.chi.override, libcamximageformatutils, libchifeature2 depends on multiple versions of the same aidl_interface: android.hardware.graphics.allocator-V1-ndk, android.hardware.graphics.allocator-V2-ndk-source
@@ -958,6 +958,7 @@ odm/lib64/aiframe/libQnnHtp.so;MODULE_SUFFIX=.aiframe
 odm/lib64/aiframe/libQnnHtpPrepare.so;MODULE_SUFFIX=.aiframe
 odm/lib64/aiframe/libQnnHtpV73Stub.so;MODULE_SUFFIX=.aiframe
 odm/lib64/aiframe/libQnnSystem.so;MODULE_SUFFIX=.aiframe
+odm/lib64/aiframe/libaiboost_litert.so
 odm/lib64/aiframe/libaiboost_qnn_external_delegate.so;FIX_SONAME
 odm/lib64/aiframe/libqcom_llm.so
 odm/lib64/aiframe/libtransformer_lite.so
@@ -977,7 +978,7 @@ odm/lib64/libaiboost_te.so;FIX_SONAME
 # NFC
 odm/etc/nfc/libnfc-mtp-SN220.conf_24881:vendor/etc/libnfc-nxp.conf
 odm/etc/nfc/libnfc-nci.conf_24881:vendor/etc/libnfc-nci.conf
-odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:vendor/firmware/sn220u.bin
+odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_47:vendor/firmware/sn220u.bin
 
 # OPLUS Display
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
