@@ -49,10 +49,7 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'odm/etc/camera/CameraHWConfiguration.config': blob_fixup()
         .regex_replace('SystemCamera =  0;  0;  0;  0;  1;', 'SystemCamera =  0;  0;  0;  0;  0;')
-        .regex_replace('OpenUltraHighResForXts        = false', 'OpenUltraHighResForXts        = true')
         .regex_replace(r'(\[OemSupportedCustomImageSizes0\]\n(?:    ImageSizes.*\n)*)', r'\1    ImageSizes[13] =  8192; 6144    # 4:3        full size\n'),
-    'odm/lib64/hw/camera.oemlayer.so': blob_fixup()
-        .binary_regex_replace(b'\x68\x3e\x44\xb9\x68\x00\x00\x35\x68\x42\x44\xb9', b'\x68\x3e\x44\xb9\x03\x00\x00\x14\x68\x42\x44\xb9'),
     'odm/lib64/libAlgoProcess.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V3-ndk.so', 'android.hardware.graphics.common-V7-ndk.so')
         .replace_needed('android.hardware.graphics.common-V4-ndk.so', 'android.hardware.graphics.common-V7-ndk.so'),
@@ -85,6 +82,15 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/libnfc-nxp.conf': blob_fixup()
         .regex_replace('(NXPLOG_.*_LOGLEVEL)=0x03', '\\1=0x02')
         .regex_replace('NFC_DEBUG_ENABLED=1', 'NFC_DEBUG_ENABLED=0'),
+    'vendor/lib64/hw/camera.qcom.so': blob_fixup()
+        .binary_regex_replace(
+            b'\x02\x92\x4f\x7a\xf7\\?\x00\xf9\x68\x00\x00\x54\xf8\xaf\x45\xa9',
+            b'\x02\x92\x4f\x7a\xf7\x3f\x00\xf9\x1f\x20\x03\xd5\xf8\xaf\x45\xa9',
+        )
+        .binary_regex_replace(
+            b'\x98\x02\x80\x52\x5f\x03\x15\x6b\xb8\x01\xa0\x72\xa3\x00\x00\x54\x7f\x03\x13\x6b\x63\x00\x00\x54\x58\x01\x80\x52\xb8\x01\xa0\x72',
+            b'\x58\x01\x80\x52\x5f\x03\x15\x6b\xb8\x01\xa0\x72\xa3\x00\x00\x54\x7f\x03\x13\x6b\x63\x00\x00\x54\x58\x01\x80\x52\xb8\x01\xa0\x72',
+        ),
     'vendor/lib64/hw/camera.qcom.sm8650.so': blob_fixup()
         .binary_regex_replace(b'\x01\x14\x00\x54\xe6\xa7\x41\xb9\xe6\x14\x00\x34\xfb\xdb\x40\xf9', b'\x01\x14\x00\x54\xe6\xa7\x41\xb9\xa7\x00\x00\x14\xfb\xdb\x40\xf9')
         .binary_regex_replace(b'\x3e\x00\x80\x52\xe6\xa7\x41\xb9\x66\xeb\xff\x35\xf9\xdb\x40\xf9', b'\x3e\x00\x80\x52\xe6\xa7\x41\xb9\x1f\x20\x03\xd5\xf9\xdb\x40\xf9')
