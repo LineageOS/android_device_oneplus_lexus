@@ -5,8 +5,6 @@
 # com.oplus.node.mvgsat, com.oplus.node.sstabphoto, com.qti.node.dewarp, com.qti.chi.override, libcamximageformatutils, libchifeature2 depends on multiple versions of the same aidl_interface: android.hardware.graphics.allocator-V1-ndk, android.hardware.graphics.allocator-V2-ndk-source
 
 # ACDB
-odm/etc/acdbdata/FTM/acdb_cal.acdb
-odm/etc/acdbdata/FTM/workspaceFileXml.qwsp
 odm/etc/acdbdata/Audio_Parameter_Version.txt
 odm/etc/acdbdata/acdb_cal.acdb
 odm/etc/acdbdata/up_ve_enpuv4_ha.eai
@@ -226,7 +224,6 @@ odm/lib64/camera/com.qti.sensor.lexusfront.so
 odm/lib64/camera/com.qti.sensor.lexusmain.so
 odm/lib64/camera/com.qti.sensor.lexuswide.so
 odm/lib64/camera/com.qti.sensormodule.lexusfront.bin
-odm/lib64/camera/com.qti.sensormodule.lexusfront_DVT.bin
 odm/lib64/camera/com.qti.sensormodule.lexusmain.bin
 odm/lib64/camera/com.qti.sensormodule.lexuswide.bin
 odm/lib64/camera/com.qti.tuned.default.bin
@@ -672,7 +669,6 @@ vendor/firmware/CAMERA_ICP.b20
 vendor/firmware/CAMERA_ICP.elf
 vendor/firmware/CAMERA_ICP.mbn
 vendor/firmware/CAMERA_ICP.mdt
-vendor/firmware/CAMERA_ICP_170.elf
 vendor/firmware/tof8801_firmware.bin
 
 # Charger firmware
@@ -753,25 +749,6 @@ odm/etc/PanelChaplin/panelchaplin
 odm/etc/vintf/manifest/vintf_manifext_aidl_panelchaplin.xml
 odm/lib64/libPanelChaplin.so
 vendor/lib64/libPanelChaplin.so;MODULE_SUFFIX=_vendor
-
-# Display (Pixelworks)
-odm/lib64/libpwirisfeature.so
-odm/lib64/libpwirishalwrapper.so
-odm/lib64/vendor.pixelworks.hardware.display@1.0.so
-odm/lib64/vendor.pixelworks.hardware.display@1.1.so
-odm/lib64/vendor.pixelworks.hardware.display@1.2.so
-odm/lib64/vendor.pixelworks.hardware.feature@1.0.so
-odm/lib64/vendor.pixelworks.hardware.feature@1.1.so
-vendor/lib64/libpwirisfeature.so;MODULE_SUFFIX=_vendor
-vendor/lib64/libpwirishal.so
-vendor/lib64/libpwirishalwrapper.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.display-V2-ndk.so
-vendor/lib64/vendor.pixelworks.hardware.display@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.display@1.1.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.display@1.2.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.feature-V1-ndk.so
-vendor/lib64/vendor.pixelworks.hardware.feature@1.0.so;MODULE_SUFFIX=_vendor
-vendor/lib64/vendor.pixelworks.hardware.feature@1.1.so;MODULE_SUFFIX=_vendor
 
 # Display (SDM)
 vendor/bin/init.qti.graphics.sh
@@ -854,28 +831,6 @@ vendor/firmware/evass-lt.b18
 vendor/firmware/evass-lt.b19
 vendor/firmware/evass-lt.mbn
 vendor/firmware/evass-lt.mdt
-vendor/firmware/evass.b00
-vendor/firmware/evass.b01
-vendor/firmware/evass.b02
-vendor/firmware/evass.b03
-vendor/firmware/evass.b04
-vendor/firmware/evass.b05
-vendor/firmware/evass.b06
-vendor/firmware/evass.b07
-vendor/firmware/evass.b08
-vendor/firmware/evass.b09
-vendor/firmware/evass.b10
-vendor/firmware/evass.b11
-vendor/firmware/evass.b12
-vendor/firmware/evass.b13
-vendor/firmware/evass.b14
-vendor/firmware/evass.b15
-vendor/firmware/evass.b16
-vendor/firmware/evass.b17
-vendor/firmware/evass.b18
-vendor/firmware/evass.b19
-vendor/firmware/evass.mbn
-vendor/firmware/evass.mdt
 
 # Face unlock
 odm/bin/hw/vendor.oplus.hardware.biometrics.face@1.0-service_uff
@@ -932,14 +887,9 @@ odm/vendor/firmware/alipay.b08
 odm/vendor/firmware/alipay.mdt
 
 # Graphics (Adreno firmware)
-vendor/firmware/gen70900_aqe.fw
-vendor/firmware/gen70900_sqe.fw
-vendor/firmware/gen70900_zap.mbn
 vendor/firmware/gen71100_gmu.bin
 vendor/firmware/gen71100_sqe.fw
 vendor/firmware/gen71100_zap.mbn
-vendor/firmware/gmu_gen70900.bin
-vendor/firmware/qps615_fw.bin
 vendor/gpu/kbc/sequence_manifest.bin
 vendor/gpu/kbc/unified_kbcs_64.bin
 vendor/gpu/kbc/unified_ksqs.bin
@@ -980,7 +930,6 @@ odm/etc/nfc/sn220u.bin_sn220tu_fw_01_01_45:vendor/firmware/sn220u.bin
 
 # OPLUS Display
 odm/bin/hw/vendor.oplus.hardware.displaypanelfeature-service
-odm/bin/cwb_utils_aidl
 odm/etc/init/vendor.oplus.hardware.displaypanelfeature-service.rc
 odm/etc/vintf/manifest/manifest_oplus_displaypanelfeature_aidl.xml
 odm/lib64/libdisplayaidlapis.so
@@ -1008,15 +957,11 @@ odm/etc/sensor/sensor_config.json
 
 # Touchscreen firmware
 odm/firmware/tp/24881/FW_S3910_TIANMA.img
-odm/firmware/tp/24881/FW_S3910_TIANMA_FAE.img
 odm/firmware/tp/24881/FW_S3910_TIANMA_HBP.img
-odm/firmware/tp/24881/FW_S3910_TIANMA_HBP_FAE.img
 odm/firmware/tp/24881/GloveDetect.tflite
 odm/firmware/tp/24881/LIB_S3910_TIANMA_HBP_TS_ALGO.so
-odm/firmware/tp/24881/LIB_S3910_TIANMA_HBP_TS_ALGO_HWASAN.so
 odm/firmware/tp/24881/LIB_S3910_TIANMA_HBP_TS_HAL.so
 odm/firmware/tp/24881/LIMIT_S3910_TIANMA_HBP.img
-odm/firmware/tp/24881/LIMIT_S3910_TIANMA_HBP_AGING.img
 odm/firmware/tp/24881/libIfp.so
 odm/firmware/tp/24881/libaifilm.so
 odm/firmware/tp/24881/model.so
@@ -1025,13 +970,6 @@ odm/firmware/tp/24881/sys_edge_touch_config.xml
 odm/firmware/tp/24881/sys_touch_algo_feature_config.xml
 odm/firmware/tp/24881/sys_touch_function_feature_config.xml
 odm/firmware/tp/24881/sys_touch_scene_config.xml
-
-# UFS firmware
-odm/firmware/ufs/MICRON-MT256GBEAZ4U31.bin
-odm/firmware/ufs/MICRON-MT512GAYAZ4U31.bin
-odm/firmware/ufs/SKhynix-HN8T15DEHKX075.bin
-odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
-odm/firmware/ufs/ufs_version_config.xml
 
 # Vibrator - from realme GT Neo6 (RMX3852_17.0.1.200(CN01))
 odm/etc/aac_richtap.config|07ee823f2d93312b0326ca2b21f6ef145d00ce60
@@ -1044,13 +982,9 @@ odm/firmware/aw8697_haptic_170_soft.bin
 
 # VPU firmware
 vendor/firmware/vpu20_2v.mbn
-vendor/firmware/vpu20_2v_unsigned.mbn
 vendor/firmware/vpu20_4v.mbn
-vendor/firmware/vpu20_4v_unsigned.mbn
 vendor/firmware/vpu30_2v.mbn
-vendor/firmware/vpu30_2v_unsigned.mbn
 vendor/firmware/vpu33_4v.mbn
-vendor/firmware/vpu33_4v_unsigned.mbn
 
 # WiFi
 odm/etc/wifi/qca6750/bdwlan.b0e
