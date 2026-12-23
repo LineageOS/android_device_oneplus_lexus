@@ -16,6 +16,24 @@
       "message": "possible that this matches stock?",
       "revId": "5bcb8b99fe81b9a44ca0b04b242dde81f4022d75",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e71d057_8382f32f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35436
+      },
+      "writtenOn": "2026-12-23T07:12:48Z",
+      "side": 1,
+      "message": "as in? for the pixeliris? Stock do ship those blobs but nothing needed these blobs. and we have soft iris so decided to drop as i dont see diff with and without.",
+      "parentUuid": "16da13a3_e79b45f3",
+      "revId": "5bcb8b99fe81b9a44ca0b04b242dde81f4022d75",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
