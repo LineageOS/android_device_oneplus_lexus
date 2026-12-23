@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b939d432_b4711adf",
+        "filename": "proprietary-files.txt",
+        "patchSetId": 4
+      },
+      "lineNbr": 1012,
+      "author": {
+        "id": 30975
+      },
+      "writtenOn": "2026-12-23T18:09:47Z",
+      "side": 0,
+      "message": "I would suggest don\u0027t drop this.",
+      "revId": "fca9541d679b9ec7c5ccb2ed645854d8bcc313a1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
